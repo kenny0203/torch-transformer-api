@@ -1,0 +1,17 @@
+python train.py
+docker build -t torch-transformer-api .
+docker run --rm -p 8000:8000 torch-transformer-api
+
+---
+
+# 3) Run it (Windows PowerShell)
+
+From `torch-transformer-api/`:
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+python train.py
+python -m uvicorn app.api:app --host 127.0.0.1 --port 8000
