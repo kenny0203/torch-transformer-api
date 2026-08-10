@@ -1,5 +1,7 @@
-fastapi==0.116.2
-uvicorn==0.38.0
-pydantic==2.12.0
-numpy
-torch
+# Runtime dependencies. For a CPU-only install, prefer:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+torch>=2.1
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.6
+numpy>=1.24
